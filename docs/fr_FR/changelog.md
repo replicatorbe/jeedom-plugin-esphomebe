@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.3 — 2026-11-16
+
+- Arrêt du démon : un module injoignable ne fait plus attendre dix secondes
+  sa réponse à la demande de déconnexion, et n'écrit plus deux traces d'appel
+  en erreur dans le journal. Avec deux modules injoignables, l'attente
+  dépassait le délai d'arrêt et le démon était tué.
+
 ## 0.2.2 — 2026-10-21
 
 - Arrêt du démon propre : il reçoit SIGTERM et a jusqu'à dix secondes pour

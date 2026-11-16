@@ -214,8 +214,14 @@ class Device:
         if self.logic is not None:
             await self.logic.stop()
         if self.client is not None:
+            # Déconnexion forcée : la bibliothèque envoie quand même la demande
+            # de déconnexion au module, mais n'attend pas sa réponse. Un module
+            # muet faisait attendre dix secondes, puis écrivait deux traces
+            # d'appel en erreur ; les modules s'arrêtant l'un après l'autre,
+            # deux modules muets suffisaient à dépasser le délai d'arrêt du
+            # démon, qui finissait tué.
             try:
-                await self.client.disconnect()
+                await self.client.disconnect(force=True)
             except Exception:  # noqa: BLE001 — on s'en va de toute façon
                 pass
         self.state = 'arrêté'
