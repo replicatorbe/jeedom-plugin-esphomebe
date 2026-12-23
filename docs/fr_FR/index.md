@@ -64,6 +64,10 @@ et son historisation vous appartiennent.
 3. Enregistrez : le démon démarre (ou se recharge) et les commandes
    apparaissent quelques secondes plus tard.
 
+Juste après l'installation, le démon est « NOK » et le bouton « Démarrer »
+n'apparaît pas : c'est normal, il n'a encore aucun module à joindre. Laissez
+la gestion automatique activée, il démarrera avec le premier module.
+
 ### Où trouver la clé API
 
 C'est la clé de chiffrement du YAML du module :
@@ -80,6 +84,8 @@ dans Home Assistant : *Paramètres → Appareils et services → ESPHome →
 
 ## Dépannage
 
+- **Le bouton « Démarrer » du démon n'apparaît pas** : aucun module n'est à la
+  fois activé et pourvu d'une adresse. Ajoutez-en un et enregistrez.
 - **« clé API refusée par le module »** : la clé ne correspond pas à celle du
   firmware. Vérifiez-la caractère par caractère, `=` final compris.
 - **Le module ne se connecte pas** : le bouton « État des connexions » de la

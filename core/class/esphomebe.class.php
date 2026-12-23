@@ -51,7 +51,7 @@ class esphomebe extends eqLogic {
         if ($configured > 0) {
             $return['launchable'] = 'ok';
         } else {
-            $return['launchable_message'] = __('Aucun module actif n\'est configuré.', __FILE__);
+            $return['launchable_message'] = __('Rien à démarrer pour l\'instant : ajoutez un module ESPHome, activez-le et renseignez son adresse. Le démon démarrera tout seul.', __FILE__);
         }
         return $return;
     }

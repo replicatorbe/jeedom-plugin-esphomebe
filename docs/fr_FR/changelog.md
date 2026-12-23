@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.4 — 2026-12-23
+
+- Sans module configuré, la page du plugin explique quoi faire au lieu
+  d'afficher « Aucun module actif n'est configuré », qui passait pour une
+  panne. La documentation le précise aussi.
+
 ## 0.2.3 — 2026-11-16
 
 - Arrêt du démon : un module injoignable ne fait plus attendre dix secondes
